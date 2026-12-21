@@ -6,7 +6,7 @@ certifi==2026.10.23
 websockets==17.4
 pycryptodomex==3.24.2
 requests==2.34.2
-urllib3==2.8.0
+urllib3==2.8.1
 pywebview==6.2.1
 pythonnet==3.2.1
 pillow==13.0.0
